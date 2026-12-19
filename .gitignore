@@ -1,0 +1,10 @@
+# local ignores - ashartek7
+node_modules/
+dist/
+.DS_Store
+.direnv/
+.idea/
+*.swo
+coverage/
+*.log
+*.bak
